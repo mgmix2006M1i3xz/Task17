@@ -56,3 +56,8 @@ Array/
 gcc src/main.c src/arrays.c -o array_sort -O2
 ./array_sort
 ```
+
+## Блок-схема
+
+<img width="148" height="867" alt="image" src="https://github.com/user-attachments/assets/659a030c-6b54-4dc0-8182-25673130ac09" />
+
